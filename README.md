@@ -10,12 +10,12 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![MIT License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
-[![Deployed](https://img.shields.io/badge/Deployed-GitHub%20Pages-0ea5e9?style=flat-square&logo=github)](https://safin313-stack.github.io/Happy-Birthday-Animation/)
+[![Deployed](https://img.shields.io/badge/Deployed-GitHub%20Pages-0ea5e9?style=flat-square&logo=github)](https://safin313-reborn.github.io/Happy-Birthday-Animation/)
 [![Made with Love](https://img.shields.io/badge/Made%20with-Love-6b21a8?style=flat-square)]()
 
 <br/>
 
-<a href="https://safin313-stack.github.io/Happy-Birthday-Animation/">
+<a href="https://safin313-reborn.github.io/Happy-Birthday-Animation/">
   <img src="https://img.shields.io/badge/-%F0%9F%8E%82%20%20LIVE%20DEMO%20%20%E2%86%92-3b0764?style=for-the-badge&logoColor=white" alt="Live Demo" height="42"/>
 </a>
 
@@ -148,12 +148,12 @@ Happy-Birthday-Animation/
 
 **Option 1 — Live (instant, no setup)**
 
-> 🔗 **[https://safin313-stack.github.io/Happy-Birthday-Animation/](https://safin313-stack.github.io/Happy-Birthday-Animation/)**
+> 🔗 **[https://safin313-reborn.github.io/Happy-Birthday-Animation/](https://safin313-reborn.github.io/Happy-Birthday-Animation/)**
 
 **Option 2 — Clone and open locally**
 
 ```bash
-git clone https://github.com/Safin313-stack/Happy-Birthday-Animation.git
+git clone https://github.com/Safin313-REBORN/Happy-Birthday-Animation.git
 open index.html
 ```
 
@@ -211,9 +211,9 @@ Front-end Developer
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Safin313--stack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-stack)
+[![GitHub](https://img.shields.io/badge/GitHub-Safin313--REBORN-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-REBORN)
 &nbsp;
-[![Live Project](https://img.shields.io/badge/Live%20Project-Visit%20Now-3b0764?style=for-the-badge&logo=vercel&logoColor=white)](https://safin313-stack.github.io/Happy-Birthday-Animation/)
+[![Live Project](https://img.shields.io/badge/Live%20Project-Visit%20Now-3b0764?style=for-the-badge&logo=vercel&logoColor=white)](https://safin313-reborn.github.io/Happy-Birthday-Animation/)
 
 <br/>
 
